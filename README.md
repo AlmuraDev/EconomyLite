@@ -22,6 +22,11 @@ EconomyLite is a lightweight, yet advanced economy plugin for your Sponge server
 
 Drag and drop EconomyLite into your "mods" folder along with SpongeNeo and start your server. The configuration files can be found in `config/economylite`.
 
+### Version 3.1 (branch `3.1`): SpongeAPI 22 / SpongeNeo
+
+Version 3.1 is version 3.0 for SpongeAPI 22, the API of SpongeNeo for Minecraft 26.4, with the same commands, configuration and
+database, so a 3.0 server's `config/economylite` carries over as it is. Everything below holds for it too.
+
 ### Version 3 (branch `4.0`): SpongeAPI 21 / SpongeNeo
 
 This branch runs on SpongeAPI 21, the API of SpongeNeo for Minecraft 26.3, and builds with JDK 25 (`gradlew build`, jar in `build/libs`).
